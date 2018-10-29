@@ -1,16 +1,17 @@
 Welcome to the MPS-2018-Soimii-CardGame wiki!
 
 Members:
-Project manager: Silviu-Teodor Stancioiu
-Team lead: Adrian Stefan
-Developer: Bogdan Penisoara 
-Developer: Catalin Gheorghe
-Developer: Vlad Teodor
-Tester + Developer: Clara Maria
+Hawk manager: Silviu-Teodor Stancioiu
+Hawk lead: Adrian Stefan
+Penguin Developer: Bogdan Penisoara 
+Penguin Developer: Catalin Gheorghe
+Penguin Developer: Vlad Teodor
+Penguin Tester + Developer: Clara Maria
 
 
 This ought to be a card game like Gwent, Heartstone or the likes of those.
-
+The game will game a strong football emphasis, cards will be famous football players with their attributes related to their real life performance.
+ 
 Project will be developed in javascript with sockets.io, jquery.
 The front-end part will developed with html and css.
 

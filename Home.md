@@ -15,7 +15,6 @@ The game will game a strong football emphasis, cards will be famous football pla
 
 Task that lead to this project is [here](https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1)
 
-TODO //improve the next part
 Project will be developed in javascript with sockets.io, jquery.
 The front-end part will developed with html and css.
 

@@ -11,7 +11,11 @@ Penguin Tester + Developer: Clara Maria
 
 This ought to be a card game like Gwent, Heartstone or the likes of those.
 The game will game a strong football emphasis, cards will be famous football players with their attributes related to their real life performance.
- 
+
+Task that lead to this project is here:
+https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
+
+TODO //improve the next part
 Project will be developed in javascript with sockets.io, jquery.
 The front-end part will developed with html and css.
 

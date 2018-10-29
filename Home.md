@@ -18,3 +18,4 @@ The front-end part will developed with html and css.
 Coding style standard: https://www.w3schools.com/js/js_conventions.asp
 
 Work is in progress!
+This is where our app will be deployed. You can see https://hawks-card-game.herokuapp.com/ to check the on-going development.
